@@ -30,9 +30,9 @@
     },
     {
       "type": "NYCTrafficVideo",
-      "source": "https://s52.nysdot.skyvdn.com:443/rtplive/R11_140/playlist.m3u8",
-      "location": "I-495 at 84th Street",
-      "label": "84th Street"
+      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_142/playlist.m3u8",
+      "location": "I-495 at 99th Street",
+      "label": "99th Street"
     },
     {
       "type": "NYCTrafficVideo",
