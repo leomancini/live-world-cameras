@@ -24,15 +24,15 @@
     },
     {
       "type": "NYCTrafficVideo",
-      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_143/playlist.m3u8",
-      "location": "I-495 at Grand Central Parkway",
+      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_145/playlist.m3u8",
+      "location": "I-495 at Lawrence Street",
       "label": "Long Island Expressway"
     },
     {
       "type": "NYCTrafficVideo",
-      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_142/playlist.m3u8",
-      "location": "I-495 at 99th Street",
-      "label": "99th Street"
+      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_146/playlist.m3u8",
+      "location": "I-495 at 146th Street",
+      "label": "146th Street"
     },
     {
       "type": "NYCTrafficVideo",
