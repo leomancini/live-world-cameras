@@ -24,8 +24,8 @@
     },
     {
       "type": "NYCTrafficVideo",
-      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_145/playlist.m3u8",
-      "location": "I-495 at Lawrence Street",
+      "source": "https://s53.nysdot.skyvdn.com:443/rtplive/R11_147/playlist.m3u8",
+      "location": "I-495 at Kissena Blvd",
       "label": "Long Island Expressway"
     },
     {
